@@ -32,6 +32,10 @@ Our implementation supports three environments based on the [AgentGym](https://g
 - [WebShop](examples/webshop/README.md): a web-based online shopping environment.
 - [SciWorld](examples/sciworld/README.md): a text-based scientific experimentation environment.
 
+## 🤗 Models
+
+The model checkpoints are available on [HuggingFace](https://huggingface.co/collections/xxyQwQ/strata). You can download them for evaluation.
+
 ## 📜 Citation
 
 Please consider citing our paper if you find it helpful:
