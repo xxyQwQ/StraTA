@@ -1,0 +1,46 @@
+import asyncio
+from fastapi import FastAPI
+from .env_wrapper import server
+from .model import *
+
+app = FastAPI()
+
+
+@app.get("/")
+def hello():
+    return "This is environment AlfWorld."
+
+
+@app.post("/create")
+async def create():
+    return await asyncio.to_thread(server.create)
+
+
+@app.post("/step")
+async def step(body: StepRequestBody):
+    return await asyncio.to_thread(server.step, body.id, body.action)
+
+
+@app.post("/reset")
+async def reset(body: ResetRequestBody):
+    return await asyncio.to_thread(server.reset, body.id, body.game, body.world_type)
+
+
+@app.post("/close")
+async def close(body: CloseRequestBody):
+    return await asyncio.to_thread(server.close, body.id)
+
+
+@app.get("/available_actions")
+def get_available_actions(id: int):
+    return server.get_available_actions(id)
+
+
+@app.get("/observation")
+def get_observation(id: int):
+    return server.get_observation(id)
+
+
+@app.get("/detail")
+def get_detailed_info(id: int):
+    return server.get_detailed_info(id)
