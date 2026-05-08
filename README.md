@@ -7,18 +7,18 @@
 </p>
 
 <p align="center">
-    <a href="https://arxiv.org/abs/0000.00000"> <img alt="arXiv Paper" src="https://img.shields.io/badge/arXiv-Paper-red?style=for-the-badge&logo=arxiv&logoColor=red"></a>
+    <a href="https://arxiv.org/abs/2605.06642"> <img alt="arXiv Paper" src="https://img.shields.io/badge/arXiv-Paper-red?style=for-the-badge&logo=arxiv&logoColor=red"></a>
     <a href="https://github.com/xxyQwQ/StraTA"> <img alt="GitHub Code" src="https://img.shields.io/badge/GitHub-Code-blue?style=for-the-badge&logo=github&logoColor=blue"></a>
     <a href="https://huggingface.co/collections/xxyQwQ/strata"> <img alt="HuggingFace Model" src="https://img.shields.io/badge/HuggingFace-Model-yellow?style=for-the-badge&logo=huggingface&logoColor=yellow"></a>
 </p>
 
 ![Teaser](assets/teaser.png)
 
-In this work, we present Strategic Trajectory Abstraction (StraTA), a simple framework that introduces an explicit trajectory-level strategy into agentic reinforcement learning (RL). StraTA samples a compact strategy from the initial task state, conditions subsequent actions on that strategy, and trains strategy generation and action execution jointly with a hierarchical GRPO-style rollout design, further enhanced by diverse strategy rollout and critical self-judgment.
+In this work, we present **Stra**tegic **T**rajectory **A**bstraction (StraTA), a simple framework that introduces an explicit trajectory-level strategy into agentic reinforcement learning (RL). StraTA samples a compact strategy from the initial task state, conditions subsequent actions on that strategy, and trains strategy generation and action execution jointly with a hierarchical GRPO-style rollout design, further enhanced by diverse strategy rollout and critical self-judgment.
 
 ## 📰 News
 
-- **[2026/05/04]** The preprint of our paper is available on [arXiv](https://arxiv.org/abs/0000.00000), with code released on [GitHub](https://github.com/xxyQwQ/StraTA).
+- **[2026/05/04]** The preprint of our paper is available on [arXiv](https://arxiv.org/abs/2605.06642), with code released on [GitHub](https://github.com/xxyQwQ/StraTA).
 
 ## ⚙️ Setup
 
@@ -43,8 +43,8 @@ Please consider citing our paper if you find it helpful:
 ```bibtex
 @article{xue2026strata,
   title={StraTA: Incentivizing Agentic Reinforcement Learning with Strategic Trajectory Abstraction},
-  author={Xue, Xiangyuan},
-  journal={arXiv preprint arXiv:0000.00000},
+  author={Xue, Xiangyuan and Zhou, Yifan and Wang, Zidong and Tang, Shengji and Torr, Philip and Ouyang, Wanli and Bai, Lei and Yin, Zhenfei},
+  journal={arXiv preprint arXiv:2605.06642},
   year={2026}
 }
 ```
