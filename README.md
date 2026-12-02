@@ -18,6 +18,8 @@ In this work, we present **Stra**tegic **T**rajectory **A**bstraction (StraTA), 
 
 ## 📰 News
 
+- **[2026/10/31]** Our poster and slides are uploaded and can be found [here](https://neurips.cc/virtual/2026/loc/sydney/poster/152317).
+- **[2026/09/25]** StraTA is accepted by NeurIPS 2026.
 - **[2026/05/04]** The preprint of our paper is available on [arXiv](https://arxiv.org/abs/2605.06642), with code released on [GitHub](https://github.com/xxyQwQ/StraTA).
 
 ## ⚙️ Setup
